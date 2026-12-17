@@ -1,0 +1,65 @@
+{
+  "method": "Log file birth to last write, including process overhead. Parallel, cached and partial stages. Do not sum. Use logged timings where available.",
+  "logs": {
+    "outputs/localization_test_20261202/detect_EO.log": {
+      "created": "2026-12-02 00:36:29.865933395 +0800",
+      "last_write": "2026-12-02 00:36:58.689933096 +0800",
+      "approx_seconds": 28.82,
+      "last_log_excerpt": "Done. (25.333s)"
+    },
+    "outputs/localization_test_20261202/detect_IR.log": {
+      "created": "2026-12-02 00:36:31.324933431 +0800",
+      "last_write": "2026-12-02 00:36:54.488933271 +0800",
+      "approx_seconds": 23.16,
+      "last_log_excerpt": "Done. (19.547s)"
+    },
+    "outputs/localization_test_20261202/refine.log": {
+      "created": "2026-12-02 00:39:37.486897191 +0800",
+      "last_write": "2026-12-02 00:56:56.511938173 +0800",
+      "approx_seconds": 1039.03,
+      "last_log_excerpt": "Finished 1392 images 64620 objects seconds 649.7"
+    },
+    "outputs/localization_ensemble_20261202/logs/prepare_test_0.log": {
+      "created": "2026-12-02 16:56:56.568105110 +0800",
+      "last_write": "2026-12-02 17:02:12.108779944 +0800",
+      "approx_seconds": 315.54,
+      "last_log_excerpt": "completed 128"
+    },
+    "outputs/localization_ensemble_20261202/logs/prepare_test_1.log": {
+      "created": "2026-12-02 16:56:56.303107268 +0800",
+      "last_write": "2026-12-02 17:03:21.753318337 +0800",
+      "approx_seconds": 385.45,
+      "last_log_excerpt": "completed 145"
+    },
+    "outputs/localization_ensemble_20261202/logs/prepare_test_2.log": {
+      "created": "2026-12-02 16:56:55.593113055 +0800",
+      "last_write": "2026-12-02 17:03:31.571254408 +0800",
+      "approx_seconds": 395.98,
+      "last_log_excerpt": "completed 147"
+    },
+    "outputs/localization_ensemble_20261202/logs/apply_test_final.log": {
+      "created": "2026-12-02 17:11:09.231422039 +0800",
+      "last_write": "2026-12-02 17:11:18.417455329 +0800",
+      "approx_seconds": 9.19,
+      "last_log_excerpt": "{'images': 1392, 'routed': 420, 'selector_changed_images': 222, 'changed_vs_original': 232, 'actions': {'fine_bound"
+    },
+    "outputs/localization_ensemble_20261202/logs/select_final.log": {
+      "created": "2026-12-02 17:02:46.713548751 +0800",
+      "last_write": "2026-12-02 17:03:09.196400498 +0800",
+      "approx_seconds": 22.48,
+      "last_log_excerpt": "{\"selection\": {\"model\": \"hgb15\", \"threshold\": 0.02, \"calibration_groups\": [\"G02\", \"G07\", \"G10\"], \"criterion\": \"Site"
+    },
+    "outputs/localization_review_20261203/priority_repair/release_candidate/test.log": {
+      "created": "2026-12-03 13:36:44.472260403 +0800",
+      "last_write": "2026-12-03 13:43:26.647936213 +0800",
+      "approx_seconds": 402.18,
+      "last_log_excerpt": "batch 1392/1392 IR/test_696: 12 -> 12"
+    },
+    "outputs/localization_review_20261203/priority_repair/sam3_ownership/test_batch.log": {
+      "created": "2026-12-03 15:06:14.459983187 +0800",
+      "last_write": "2026-12-03 15:08:04.089971775 +0800",
+      "approx_seconds": 109.63,
+      "last_log_excerpt": "batch 1392/1392 IR/test_696: 12 -> 12"
+    }
+  }
+}

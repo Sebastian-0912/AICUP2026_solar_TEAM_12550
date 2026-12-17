@@ -1,0 +1,49 @@
+{
+  "execution": {
+    "analysis/localization/__init__.py": "62843214484eac336349af5d7958b6048041e2fbeb76fcc9bd3c11129eeda4d8",
+    "analysis/localization/cli.py": "1b0fa77bd27d13eda68eae7e681bcd03746e81ce5ad512b0ffac25ff7a0c4fe6",
+    "analysis/localization/common.py": "692f03c87d831d8f1179fd83d3498e2bd3dd9583166f698f6c51f8d36902c28e",
+    "analysis/localization/evaluate.py": "7e847eeea27f4901e0d00bc3604d2e9d0118a79d4c20ed25972e5b77f219e8ce",
+    "analysis/localization/geometry.py": "00809ace5aa646c00ec0523784cb0615ad9877c5e5af4944c50cb406e38edcd0",
+    "analysis/localization/instances.py": "bb16aea01e2b630b499da7ee9ebcb625a450d94403332b2c0fa80a79464463db",
+    "analysis/localization/legacy.py": "b7f1f41b7a9e1954f86aaf28df9ea7d4f554d9b6937179d005aab90f47922cf9",
+    "analysis/localization/pipeline.py": "1ef32b9b00cf1f251730564294aedbc39356faf7356d834e2c7d109f08cd00c4",
+    "analysis/localization/review.py": "5d3c7e43141d1536c32a0b19f2a16ab25feb782786eae728d499aefa71fba341",
+    "analysis/localization/scene.py": "860c48cbeecd3c4d21d1c6ce4df89cff568584fa695c4f32b5bdb70fa6332c23",
+    "analysis/localization/tests.py": "8ac86a5ddc460926fa18e7d0bda77b559aa13cbc96c4f941f8d97fe582c90ed8",
+    "analysis/localization/config.json": "551b7b542f0f8126ba8fe99b183a242c2984ae9acfa474731e3a53f103edf2f8",
+    "analysis/localization/frozen_sources.zip": "3003cece388940b963765845836f139d1893fff3d5484b4880219344af3b3999",
+    "analysis/solar.py": "4d37baa896ac22030b9987a177b01c707387eaa5dedbcfff22becf6efa64732e"
+  },
+  "stage": "physical",
+  "stage_sha256": "6ed64d645f24dbeb5b44c46101056b33249ee11470890afead488e460c85d937",
+  "initial": {
+    "baseline/prb/runs/train/pv/weights/best.pt": "5d714cefbd37fb8622945eb0833696a77713ee9d20e66cd533c51d22bcddd7b7",
+    "outputs/localization_refine_20261201/weights/sam2.1_hiera_large.pt": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+    "outputs/localization_round2_20261201/gate_selection.json": "0d0cc1f043e082d110f76db3b4d2850a9b580436ba3bc6f8f9872df53a140fa8",
+    "outputs/localization_shape_20261201/gate_selection.json": "6d67600b61d09191d37196371fc65fc15e26f39a935062534b6c591a95ed2ddb",
+    "outputs/localization_recall_20261201/final_selection.json": "b3fa46cae2067b6122199780500a81a5180a92f4ea8eb5196c531dcc4a38076c",
+    "outputs/localization_rotation_20261201/final_selection.json": "aff06cdd69f008312646a11ea7c7cab18f5c6b6905df848b1101e2ad47f95bdf",
+    "outputs/localization_tail_20261202/final_selection.json": "31c6627f3ccb073cba30b6c3bac5a1676032e375d6649ec0ec9aa8a1f02f70eb",
+    "outputs/localization_round2_20261201/edges/foldall.pt": "8c4218e808e27c45651e4589c9d20edc12095e773c964f4a68ee3964c0b5b305",
+    "outputs/localization_round2_20261201/edges/position/foldall.pt": "b2e8bf48f10b042bdb55b5948e196591c659344e14ea2ff4b65b14d5dcac0688",
+    "outputs/localization_round2_20261201/edges/position_long/foldall.pt": "5d58854024d54d377ac6fac8db98b4ff0d00a91ae9ac2c0a3704bc752deebfd2",
+    "analysis/refine_auto.py": "4e686221165da612fd501264116da5e13d261373c499c82948904a0946de7d9c",
+    "analysis/refine_boxes.py": "14116269697979d959aa78838bea78bea0194bde45f77feca185b0e52b199085",
+    "analysis/refine_shape_boxes.py": "07a7b522c6842ec98e059a870e41197ea839df1db8c84571937617de8c33f70f",
+    "analysis/complete_boxes.py": "db0f1ae634775fadffc421b3a7a511a7e7512cfb898f2fd679c1614a23cf904e",
+    "analysis/rotation_refine.py": "ce5aba36f9726ddf50dd1c16701e95df8eae24438e09e294c01f18791fe08229",
+    "analysis/tail_refine.py": "34da92d6cdc54491bb5d936ca09876b66c454222672fbff190d8ede073f29dee",
+    "analysis/poly_refine.py": "9d58c97cc47ad0f96c334d0bbca15e07becbfe351d19dca98aecfb8822112b9f",
+    "analysis/box_cleanup.py": "0c1075cde368ea10fcb1d1012d1fbe63c4d415d13584839ac76604b4c6d0f2ba",
+    "analysis/localization_test.py": "97b21fdda2c5f6dd6b99bb7c12fe6a7c00db97a31d25535594238a59a61204e3"
+  },
+  "ensemble": {
+    "geometry_ensemble.py": "6b3758d5660a56596407013d8d7114b0b15459b2649e01cdf2fe540bf745a6f3",
+    "localization_ensemble_generate.py": "34f0936845927671e287d8216890541e4c065c39d550e843c94fdf653319550d",
+    "localization_ensemble_prepare.py": "5d173a8b992b2a86b80899cd48597f97930a57c8509479d75fff9f792bbe2514",
+    "localization_ensemble_select.py": "aa6e4a142056b36f220aadc4bc0fca1c565702ff2a7df6583c863e6567d0dc25",
+    "refine_auto_ensemble.py": "f801f6f0e24bf94849ec4dc9c4ac52969e8ddda9bd34e9252783c18af0f6f9d4",
+    "sam_auto_fusion.py": "c9ef694d7c1e76395ea78e2171f2cbc5a3aa0fe192ffba56b713533548c9c35e"
+  }
+}

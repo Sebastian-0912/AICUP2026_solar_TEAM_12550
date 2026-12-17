@@ -1,0 +1,37 @@
+# 主流程環境（偵測、熱斑與裂痕判定、根因文字、最終提交檔）。
+# 建立方式：
+#   conda env create -f environment.yml
+#   conda activate aicup_solar_team12550
+# PyTorch 使用 CUDA 12.8 的 wheel；若顯示卡驅動不同，請依 https://pytorch.org 選擇對應版本。
+# 外框流程（outline_sam/）使用另一套環境，見 outline_sam/README.md。
+name: aicup_solar_team12550
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.9.1+cu128
+      - torchvision==0.24.1+cu128
+      - numpy==2.3.5
+      - scipy==1.16.3
+      - scikit-learn==1.7.2
+      - opencv-python==5.0.0.93
+      - shapely==2.2.0
+      - pandas==2.3.3
+      - matplotlib==3.10.7
+      - seaborn==0.13.2
+      - Pillow==12.0.0
+      - PyYAML==6.0.3
+      - tqdm==4.67.1
+      - requests==2.32.5
+      - einops==0.8.1
+      - transformers==4.57.6
+      - tokenizers==0.22.2
+      - safetensors==0.7.0
+      - huggingface_hub==0.36.2
+      - accelerate==1.15.0
+      - torchmetrics==1.8.2   # 載入 DINOv3 程式時需要
+      - termcolor==3.3.0      # 載入 DINOv3 程式時需要

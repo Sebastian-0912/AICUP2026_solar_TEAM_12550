@@ -1,0 +1,1 @@
+{"selected": "frame", "eligible": ["points", "straight", "frame"], "objective": "Highest calibration mean IoU, requiring F1@.50 >= previous completion result.", "calibration": ["G02", "G07", "G10"], "validation_selects_nothing": true, "note": "Adaptive train-image engineering: inspected failures informed the branch; detector saw every site. Not sealed independent validation."}

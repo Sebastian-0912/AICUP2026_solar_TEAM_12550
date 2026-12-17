@@ -1,0 +1,11 @@
+# Python 3.10, Linux. Install PyTorch for CUDA 13.0 for the original edge trainer.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+shapely==2.1.2
+pillow==12.3.0
+scikit-learn==1.7.2
+scipy==1.15.3
+joblib==1.6.0
+threadpoolctl==3.8.0

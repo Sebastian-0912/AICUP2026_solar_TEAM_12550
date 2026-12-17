@@ -1,0 +1,111 @@
+{
+ "fig5": [
+  "test/EO/image/test_300.jpg",
+  "test/IR/image/test_300.jpg"
+ ],
+ "fig8": {
+  "near": 21003,
+  "far": 11086
+ },
+ "success": [
+  [
+   "hotspot",
+   "(a)",
+   "hotspot：四個模型一致",
+   13316,
+   ""
+  ],
+  [
+   "hotspot",
+   "(b)",
+   "hotspot：條狀發熱",
+   23150,
+   ""
+  ],
+  [
+   "crack",
+   "(c)",
+   "crack：近距離影像",
+   132,
+   ""
+  ],
+  [
+   "outline",
+   "(d)",
+   "panel 外框：水平排列",
+   "EO/train_0010",
+   ""
+  ]
+ ],
+ "fig9": "test/IR/image/test_028.jpg",
+ "test_output": [
+  [
+   "(a)",
+   "灰階熱影像 test_111",
+   "test/IR/image/test_111.jpg",
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   "(b)",
+   "EO 影像 test_081",
+   "test/EO/image/test_081.jpg",
+   []
+  ]
+ ],
+ "attempts": [
+  [
+   "hotspot_resnet",
+   "(a)",
+   "只用 ResNet-18 分類器判 hotspot",
+   10946,
+   ""
+  ],
+  [
+   "crack_nores",
+   "(b)",
+   "crack 分類器用在遠距離影像",
+   2665,
+   ""
+  ],
+  [
+   "outline",
+   "(c)",
+   "convex hull 外框用在傾斜的 panel",
+   "EO/train_0331",
+   ""
+  ],
+  [
+   "cap",
+   "(d)",
+   "每張偽彩色影像最多 2 個 hotspot",
+   "test/IR/image/test_280.jpg",
+   ""
+  ]
+ ],
+ "errors": [
+  [
+   "hotspot",
+   "(a)",
+   "hotspot 誤報",
+   17334,
+   ""
+  ],
+  [
+   "hotspot",
+   "(b)",
+   "hotspot 漏報",
+   1301,
+   ""
+  ],
+  [
+   "crack",
+   "(c)",
+   "crack 漏報",
+   18922,
+   ""
+  ]
+ ]
+}

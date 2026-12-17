@@ -1,0 +1,1 @@
+{"folds": [["G01", "G05", "G10", "G11", "G12"], ["G03", "G04", "G06", "G08", "G09"], ["G02", "G07"]], "epochs": 8, "variant": "position", "shift_augmentation": 0.25, "features": "band, outward normal xy, seed fractional xy, modality", "seed": 20261202, "checkpoint_rule": "Fixed final epoch; no held-out checkpoint selection"}

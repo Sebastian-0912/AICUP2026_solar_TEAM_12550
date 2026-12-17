@@ -1,0 +1,64 @@
+{
+  "rerun_seconds": {
+    "sel": {
+      "selector": 19.531592721119523
+    },
+    "edge": {
+      "match_gt": 6.712333579082042,
+      "prepare": 54.34356555296108
+    }
+  },
+  "files": {
+    "outputs/localization_ensemble_20261202/selector.joblib": {
+      "original_sha256": "f235299d4ebcb693878a1479de85056d61228c101939b81774bbebe9be641746",
+      "rerun_sha256": "f235299d4ebcb693878a1479de85056d61228c101939b81774bbebe9be641746",
+      "equal": true
+    },
+    "outputs/localization_ensemble_20261202/selector_selection.json": {
+      "original_sha256": "b4f16b72db28ffc835fb7bedc31e03355530ba23e2c49a155e18d925268f9fc6",
+      "rerun_sha256": "b4f16b72db28ffc835fb7bedc31e03355530ba23e2c49a155e18d925268f9fc6",
+      "equal": true
+    },
+    "outputs/localization_ensemble_20261202/training_dataset_summary.json": {
+      "original_sha256": "5c8a4d9c2f538b74e409a3b1549e513df92377e3140774075fcc8c70ad2be42d",
+      "rerun_sha256": "5c8a4d9c2f538b74e409a3b1549e513df92377e3140774075fcc8c70ad2be42d",
+      "equal": true
+    },
+    "outputs/localization_ensemble_20261202/calibration_comparisons.json": {
+      "original_sha256": "a43acb821a0e905dd93a159f09811b491f5b064b9b5fb1dbd903bce2067c1a99",
+      "rerun_sha256": "a43acb821a0e905dd93a159f09811b491f5b064b9b5fb1dbd903bce2067c1a99",
+      "equal": true
+    },
+    "outputs/localization_round2_20261201/edges/targets.npy": {
+      "original_sha256": "7a99d5ef25b46b0b1452886952744a9d11bd4d7f73779b80c2399776e003c7d0",
+      "rerun_sha256": "7a99d5ef25b46b0b1452886952744a9d11bd4d7f73779b80c2399776e003c7d0",
+      "equal": true
+    },
+    "outputs/localization_round2_20261201/edges/valid.npy": {
+      "original_sha256": "ea3c8fffb9355154f1f031fae9644d9944efd7c575952359b2923f332180ae38",
+      "rerun_sha256": "ea3c8fffb9355154f1f031fae9644d9944efd7c575952359b2923f332180ae38",
+      "equal": true
+    },
+    "outputs/localization_round2_20261201/edges/objects.json": {
+      "original_sha256": "40f53b2a34d0c93dd9d8e5245e5bee7d94ad138da96ec24bda7239f7aadd9cdf",
+      "rerun_sha256": "40f53b2a34d0c93dd9d8e5245e5bee7d94ad138da96ec24bda7239f7aadd9cdf",
+      "equal": true
+    },
+    "outputs/localization_round2_20261201/edges/profiles.npy": {
+      "original_sha256": "3bf71f658f6fdcc36e8381e1147130ac75118cc0b17a33f7ae6d8b890b5ff37a",
+      "rerun_sha256": "3bf71f658f6fdcc36e8381e1147130ac75118cc0b17a33f7ae6d8b890b5ff37a",
+      "equal": true
+    },
+    "outputs/localization_refine_20261201/gt.json": {
+      "original_sha256": "819c3852cac031b28fdd714271b18626c1c9ff733c29d3d6bd17a8a73e9133cc",
+      "rerun_sha256": "819c3852cac031b28fdd714271b18626c1c9ff733c29d3d6bd17a8a73e9133cc",
+      "equal": true
+    }
+  },
+  "weight_digests_in_v42_bbox": {
+    "outputs/localization_ensemble_20261202/selector.joblib": "f235299d4ebcb693878a1479de85056d61228c101939b81774bbebe9be641746",
+    "outputs/localization_round2_20261201/edges/foldall.pt": "8c4218e808e27c45651e4589c9d20edc12095e773c964f4a68ee3964c0b5b305",
+    "outputs/localization_round2_20261201/edges/position/foldall.pt": "b2e8bf48f10b042bdb55b5948e196591c659344e14ea2ff4b65b14d5dcac0688",
+    "outputs/localization_round2_20261201/edges/position_long/foldall.pt": "5d58854024d54d377ac6fac8db98b4ff0d00a91ae9ac2c0a3704bc752deebfd2"
+  }
+}

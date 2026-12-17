@@ -1,0 +1,41 @@
+{
+  "measurement": "CPU, perf_counter around each HistGradientBoostingRegressor.fit call on independent rerun, 4 OMP threads",
+  "calls": [
+    {
+      "samples": 21127,
+      "leaves": 7,
+      "fit_seconds": 0.19487238908186555
+    },
+    {
+      "samples": 33381,
+      "leaves": 7,
+      "fit_seconds": 0.26954790600575507
+    },
+    {
+      "samples": 33010,
+      "leaves": 7,
+      "fit_seconds": 0.2594516749959439
+    },
+    {
+      "samples": 21127,
+      "leaves": 15,
+      "fit_seconds": 0.2801833690609783
+    },
+    {
+      "samples": 33381,
+      "leaves": 15,
+      "fit_seconds": 0.36288776993751526
+    },
+    {
+      "samples": 33010,
+      "leaves": 15,
+      "fit_seconds": 0.3735863561742008
+    },
+    {
+      "samples": 43759,
+      "leaves": 15,
+      "fit_seconds": 0.5186296759638935
+    }
+  ],
+  "output_sha256": "f235299d4ebcb693878a1479de85056d61228c101939b81774bbebe9be641746"
+}

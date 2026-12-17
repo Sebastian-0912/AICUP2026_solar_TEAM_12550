@@ -1,0 +1,11 @@
+edge prepare 200 / 2092 seconds 5.5
+edge prepare 400 / 2092 seconds 10.8
+edge prepare 600 / 2092 seconds 16.5
+edge prepare 800 / 2092 seconds 22.1
+edge prepare 1000 / 2092 seconds 27.5
+edge prepare 1200 / 2092 seconds 31.9
+edge prepare 1400 / 2092 seconds 35.8
+edge prepare 1600 / 2092 seconds 39.5
+edge prepare 1800 / 2092 seconds 43.5
+edge prepare 2000 / 2092 seconds 47.3
+Prepared 226160 edge strips; valid targets 220625

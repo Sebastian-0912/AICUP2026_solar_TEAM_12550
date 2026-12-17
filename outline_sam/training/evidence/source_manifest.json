@@ -1,0 +1,90 @@
+{
+  "failure_analysis.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "4b850c250abe88e2c8096ca1fae898e20c65b061bad227a1949710483a8c9dc9"
+  },
+  "geometry_ensemble.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "6b3758d5660a56596407013d8d7114b0b15459b2649e01cdf2fe540bf745a6f3"
+  },
+  "localization_corner.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "62895a5d2d6c1e489b1e2b9c83a0689b6b35294cabdfb09e9b763156ce506d66"
+  },
+  "localization_edges.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "d70de415f0b97b3bd7242bef458959a29a9f9370cb6f67c01ec914be2b639802"
+  },
+  "localization_ensemble_generate.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "34f0936845927671e287d8216890541e4c065c39d550e843c94fdf653319550d"
+  },
+  "localization_ensemble_prepare.py": {
+    "archive": "archives/analysis_before_cleanup_20261203.tar.gz",
+    "sha256": "5d173a8b992b2a86b80899cd48597f97930a57c8509479d75fff9f792bbe2514"
+  },
+  "localization_ensemble_select.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "aa6e4a142056b36f220aadc4bc0fca1c565702ff2a7df6583c863e6567d0dc25"
+  },
+  "localization_fusion.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "83f8f57ab344cf29aa5d8cdb741ac96d790bc1c3aa9071e3abb10341e5653064"
+  },
+  "localization_fusion_eval.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "fc3cda15eb91d52ec1205f0bc2a8a1503998190f1b24115c60a3093d1723aee7"
+  },
+  "localization_gate.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "886eb40c521277229aafc62eb41e7d5518fc5718fa4ce7ff5a6b015d3387b4aa"
+  },
+  "localization_refine.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "99dc219a2918d26ef4dfcbc6f4836bd18b3f9ff6d345f08a74155e0d4067e501"
+  },
+  "localization_round2.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "4f8365beeb8d0fc06f95804a3927e94044043eef4207011931b62d91dd953aa0"
+  },
+  "localization_shape_sam.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "f151fbdacc01cfd3cb250dac84709e3832a226707462b5849f3b440592058301"
+  },
+  "poly_refine.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "9d58c97cc47ad0f96c334d0bbca15e07becbfe351d19dca98aecfb8822112b9f"
+  },
+  "rotation_refine.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "ce5aba36f9726ddf50dd1c16701e95df8eae24438e09e294c01f18791fe08229"
+  },
+  "sam2_auto.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "82c665d1b25ba32f0c8f77a718d739434f7319c8066d0c2e081b6dadc5a4fee7"
+  },
+  "sam2_auto_eval.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "0695fd911355942139f7c49727f1b1b21ce020508cfc99e7c36d1960c1d9f194"
+  },
+  "sam_auto_fusion.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "c9ef694d7c1e76395ea78e2171f2cbc5a3aa0fe192ffba56b713533548c9c35e"
+  },
+  "shape_refine.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "65f0b62732f6d00e94c77c38f10be63e614110184c138026a1da4747ffaa7afb"
+  },
+  "tail_refine.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "34da92d6cdc54491bb5d936ca09876b66c454222672fbff190d8ede073f29dee"
+  },
+  "tiou.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "a004a842ba7666fe1c7b539b828df0d0cf898452a781cc588a87aaffbdd063ea"
+  },
+  "train_geometry_eval.py": {
+    "archive": "v42_bbox/analysis/localization/frozen_sources.zip",
+    "sha256": "c781a94183728f44f5e936051c8458c5ef728f69afac76b29f0d16e3a0a010bb"
+  }
+}
