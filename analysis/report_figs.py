@@ -284,7 +284,7 @@ def module_block(i, tag):
     whole = titled(whole, f"熱影像 {stem}（{m['group']}）", 17)
     _, side = hs_cls.features(c, nb)
     X = S["XB"][i]
-    sc = [("ResNet（3 個 random seed 平均）", S["R3"][i]), ("DINOv3 + linear classifier（10 個視角平均）", S["Dt"][i]), ("手工特徵 + logistic regression", S["J"][i]),
+    sc = [("ResNet（3 個 random seed 平均）", S["R3"][i]), ("DINOv3 + linear classifier（10 種變換平均）", S["Dt"][i]), ("手工特徵 + logistic regression", S["J"][i]),
           ("鄰近 panel 比較網路（3 個 random seed 平均）", S["E4"][i]), ("四分數平均", S["x4"][i])]
     thr = S["thr"][m["group"]]
     W, bh = 640, 40
